@@ -19,8 +19,8 @@ A Revit plugin for creating Single Line Diagrams (SLD) with a drag-and-drop symb
 
 ### Creating a Diagram
 
-![Create Diagram](create_diagram.png)
+![Create Diagram](plugin/create_diagram.png)
 
 ### Drawing a Single Module
 
-![Draw Single Module](draw_single_module.png)
+![Draw Single Module](plugin/draw_single_module.png)

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+	<AddIn Type="Application">
+		<Name>SLD Plugin 2</Name>
+		<Assembly>C:\Users\admin\source\repos\SLD_Plugin_2\plugin\SLD_Plugin_2.dll</Assembly>
+		<FullClassName>SLD_Plugin_2.App</FullClassName>
+		<ClientId>12345679-1234-1234-1234-123456789012</ClientId>
+		<VendorId>SLD_Demo_2</VendorId>
+		<VendorDescription>Bài tập cuối khóa</VendorDescription>
+	</AddIn>
+</RevitAddIns>

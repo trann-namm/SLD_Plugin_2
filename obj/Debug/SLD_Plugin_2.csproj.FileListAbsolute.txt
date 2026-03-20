@@ -1,0 +1,6 @@
+C:\Users\admin\source\repos\SLD_Plugin_2\obj\Debug\SLD_Plugin_2.csproj.AssemblyReference.cache
+C:\Users\admin\source\repos\SLD_Plugin_2\bin\Debug\SLD_Plugin_2.dll
+C:\Users\admin\source\repos\SLD_Plugin_2\bin\Debug\SLD_Plugin_2.pdb
+C:\Users\admin\source\repos\SLD_Plugin_2\obj\Debug\SLD_Plugin_2.csproj.CoreCompileInputs.cache
+C:\Users\admin\source\repos\SLD_Plugin_2\obj\Debug\SLD_Plugin_2.dll
+C:\Users\admin\source\repos\SLD_Plugin_2\obj\Debug\SLD_Plugin_2.pdb

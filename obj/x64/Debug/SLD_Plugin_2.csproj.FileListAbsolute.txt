@@ -1,0 +1,1 @@
+C:\Users\admin\source\repos\SLD_Plugin_2\obj\x64\Debug\SLD_Plugin_2.csproj.AssemblyReference.cache
